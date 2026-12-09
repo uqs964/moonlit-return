@@ -1,13 +1,8 @@
-# 月烬照归人
+# 月面之下
 
-原创竖屏古装仙侠互动短剧。三条抉择，三种结局，所有剧情与角色均为原创虚构设定。
+原创校园文娱互动 3D 短剧。玩家以普通新生沈砚的视角，在娱乐系统、舞台身份与真实自我之间做出选择。
 
-人物画面使用 Pexels 授权摄影素材，并经过裁切与色彩处理；本项目不是《白月天后》的改编，也未使用其角色、剧情、服装或台词。
-
-摄影来源：
-
-- Heroine: https://www.pexels.com/photo/elegant-woman-in-traditional-hanfu-in-gentle-interior-32991060/
-- Lord: https://www.pexels.com/photo/elegant-portrait-of-man-in-traditional-asian-attire-34818718/
-- Oracle: https://www.pexels.com/photo/woman-in-traditional-clothing-5624783/
-
-Pexels license: https://www.pexels.com/license/
+- 三条抉择路线、三种结局
+- 移动端摇杆与桌面端 WASD 操作
+- 8 枚可收集月音符与舞台节奏玩法
+- 原创角色与剧情，不是《白月天后》的改编，也未使用其角色、演员、台词、服装或完整剧情
